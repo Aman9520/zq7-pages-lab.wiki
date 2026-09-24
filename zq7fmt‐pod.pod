@@ -1,0 +1,8 @@
+P1 <u>ZQPOD1</u>
+P2 <style>#ZQPOD2{color:red}</style>
+P3 <input value=ZQPOD3>
+P4 <div style='color:red'>ZQPOD4</div>
+P5 <button>ZQPOD5</button>
+P6 <img src=x onerror=alert('ZQPOD6')>
+P7 <script>alert('ZQPOD7')</script>
+P8 <a href="javascript:alert('ZQPOD8')">ZQPOD8</a>
