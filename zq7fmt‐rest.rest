@@ -1,0 +1,8 @@
+P1 <u>ZQRES1</u>
+P2 <style>#ZQRES2{color:red}</style>
+P3 <input value=ZQRES3>
+P4 <div style='color:red'>ZQRES4</div>
+P5 <button>ZQRES5</button>
+P6 <img src=x onerror=alert('ZQRES6')>
+P7 <script>alert('ZQRES7')</script>
+P8 <a href="javascript:alert('ZQRES8')">ZQRES8</a>
