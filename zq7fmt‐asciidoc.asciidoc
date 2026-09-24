@@ -1,0 +1,8 @@
+P1 <u>ZQASC1</u>
+P2 <style>#ZQASC2{color:red}</style>
+P3 <input value=ZQASC3>
+P4 <div style='color:red'>ZQASC4</div>
+P5 <button>ZQASC5</button>
+P6 <img src=x onerror=alert('ZQASC6')>
+P7 <script>alert('ZQASC7')</script>
+P8 <a href="javascript:alert('ZQASC8')">ZQASC8</a>
