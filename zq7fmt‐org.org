@@ -1,0 +1,8 @@
+P1 <u>ZQORG1</u>
+P2 <style>#ZQORG2{color:red}</style>
+P3 <input value=ZQORG3>
+P4 <div style='color:red'>ZQORG4</div>
+P5 <button>ZQORG5</button>
+P6 <img src=x onerror=alert('ZQORG6')>
+P7 <script>alert('ZQORG7')</script>
+P8 <a href="javascript:alert('ZQORG8')">ZQORG8</a>
