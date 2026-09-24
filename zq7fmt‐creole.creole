@@ -1,0 +1,8 @@
+P1 <u>ZQCRE1</u>
+P2 <style>#ZQCRE2{color:red}</style>
+P3 <input value=ZQCRE3>
+P4 <div style='color:red'>ZQCRE4</div>
+P5 <button>ZQCRE5</button>
+P6 <img src=x onerror=alert('ZQCRE6')>
+P7 <script>alert('ZQCRE7')</script>
+P8 <a href="javascript:alert('ZQCRE8')">ZQCRE8</a>
